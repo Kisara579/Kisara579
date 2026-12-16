@@ -61,6 +61,6 @@
 
 ## 🛡️ TryHackMe
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/kisarabeddawala.png)](https://tryhackme.com/p/kisarabeddawala)
+[![TryHackMe](https://raw.githubusercontent.com/Kisara579/Kisara579/main/assets/thm_propic.png)](https://tryhackme.com/p/kisarabeddawala)
 
 

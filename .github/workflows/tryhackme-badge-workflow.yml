@@ -20,4 +20,6 @@ jobs:
         uses: p4p1/tryhackme-badge-workflow@main
         with:
           username: "kisarabeddawala"
+          image_path: "./assets/thm_propic.png"
+          use_static_image: "true"
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
