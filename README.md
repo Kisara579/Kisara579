@@ -30,8 +30,10 @@
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=kisara579&show_icons=true&theme=dark&hide_border=true&include_all_commits=false&count_private=false&title_color=00FF99&icon_color=00FF99" width="48%" alt="GitHub statistics" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kisara579&theme=dark&hide_border=true&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" width="48%" alt="GitHub contribution streak" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kisara579&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact&title_color=00FF99" width="48%" alt="Most-used programming languages" />
+</div>
+
+<div align="left">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kisara579&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact&title_color=00FF99" width="35%" alt="Most-used programming languages" />
 </div>
 
 <div align="center">
