@@ -61,6 +61,9 @@
 
 ## 🛡️ TryHackMe
 
-[![TryHackMe](https://raw.githubusercontent.com/Kisara579/Kisara579/main/assets/thm_propic.png)](https://tryhackme.com/p/kisarabeddawala)
-
-
+<!--[![TryHackMe](https://raw.githubusercontent.com/Kisara579/Kisara579/main/assets/thm_propic.png)](https://tryhackme.com/p/kisarabeddawala)-->
+<p align="left">
+  <a href="https://tryhackme.com/p/kisarabeddawala">
+    <img src="https://cdn-images.tryhackme.com/public-profile/kisarabeddawala/badge-dark-e5d4039aae93.png" alt="kisarabeddawala's TryHackMe badge." width="400">
+  </a>
+</p>
