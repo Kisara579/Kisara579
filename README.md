@@ -19,45 +19,24 @@
 
 <h3 align="center">⚡ Tech Stack</h3>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/C-000000?style=for-the-badge&logo=c&logoColor=white" alt="C" />
-  <img src="https://img.shields.io/badge/C%23-000000?style=for-the-badge&logo=csharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=yellow" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=yellow" alt="JavaScript" />
-  <br/>
-  <img src="https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Spring-000000?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="Spring" />
-  <img src="https://img.shields.io/badge/PHP-000000?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
-  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,cs,cpp,java,python,js,ts,php,html,css,react,tailwind,nodejs,express,spring,mongodb,sklearn,git&perline=9&theme=dark" alt="C, C#, C++, Java, Python, JavaScript, TypeScript, PHP, HTML, CSS, React, Tailwind CSS, Node.js, Express, Spring, MongoDB, Scikit-learn, and Git" />
+</p>
 
 ---
 
 <h3 align="center">🔥 GitHub Stats</h3>
 
-<div align="left">
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=kisara579&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" width="48%" /> -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kisara579&theme=tokyonight&hide_border=true" width="48%" />
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kisara579&show_icons=true&theme=dark&hide_border=true&include_all_commits=false&count_private=false&title_color=00FF99&icon_color=00FF99" width="48%" alt="GitHub statistics" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=kisara579&theme=dark&hide_border=true&ring=00FF99&fire=00FF99&currStreakLabel=00FF99" width="48%" alt="GitHub contribution streak" />
+  <br/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kisara579&theme=dark&hide_border=true&include_all_commits=false&count_private=false&layout=compact&title_color=00FF99" width="48%" alt="Most-used programming languages" />
 </div>
 
-<br/>
-
-
-<!--![kisara579's Stats](https://github-readme-stats.vercel.app/api?username=kisara579&theme=vue-dark&show_icons=true&hide_border=true&count_private=true)-->
-![](https://github-readme-stats.vercel.app/api?username=kisara579&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=kisara579&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=kisara579&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-<!-- <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kisara579&theme=tokyonight&hide_border=true&layout=compact" width="60%" />
-</div> -->
-
-<!-- <br/> -->
-
-<div align="left">
+<div align="center">
   <img src="https://komarev.com/ghpvc/?username=kisara579&label=Profile%20views&color=00FF99&style=flat" alt="Profile Views" />
-</div> 
+</div>
 
 ## 🛡️ TryHackMe
 
